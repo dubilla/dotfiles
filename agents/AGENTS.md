@@ -36,3 +36,17 @@ portless run next dev           # wrapped
 ```
 
 The `tee` must sit on the outermost command so all wrapper + child output is captured. If a project has a dev server but no logging set up, remind the user.
+
+# Code & Commit Standards
+- Only commit working code: typecheck, lint, and tests must pass first.
+- Commit messages are one line, no body. Never add AI co-author trailers.
+- Don't write comments explaining code changes; git holds that history.
+- Internal services: if/else. External services: try/catch.
+- Clickable elements always get `cursor: pointer` / `cursor-pointer`.
+- Schema changes go through the project's migration system, never raw SQL.
+- Tests never hardcode IDs; assume auto-increment is non-sequential.
+- NEVER run or recommend `vercel env pull .env.local` (it overwrites local env). Pull to `.env.production` or back up first.
+- New projects: Drizzle for simple apps, Prisma for complex data models. Otherwise use what the project uses.
+
+# Routing
+Next.js idioms first; where Next is unopinionated, Rails naming. API: HTTP verbs in `route.js` on `/api/resources[/id]`. Pages: `/resources`, `/resources/new`, `/resources/[id]`, `/resources/[id]/edit`. No `/update`, `/create`, `/view`, `/delete` segments.
