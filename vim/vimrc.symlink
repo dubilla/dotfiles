@@ -44,7 +44,7 @@ let g:ctrlp_map = '<c-p>'
 let g:ctrlp_cmd = 'CtrlP'
 
 " FZF
-set rtp+=/usr/local/opt/fzf
+set rtp+=/opt/homebrew/opt/fzf
 
 " Set CtrlP to Show Hidden Files
 let g:ctrlp_show_hidden = 1
