@@ -40,6 +40,7 @@ The `tee` must sit on the outermost command so all wrapper + child output is cap
 # Code & Commit Standards
 - Only commit working code: typecheck, lint, and tests must pass first.
 - Commit messages are one line, no body. Never add AI co-author trailers.
+- Commit messages and PR titles/descriptions describe the current state only, as though nothing else will ever change. Never write "temporarily", "for now", "until X", "ahead of the next PR", or a follow-ups section. Plans go in the chat, not in git history.
 - Don't write comments explaining code changes; git holds that history.
 - Internal services: if/else. External services: try/catch.
 - Clickable elements always get `cursor: pointer` / `cursor-pointer`.
