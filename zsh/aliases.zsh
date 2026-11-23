@@ -10,3 +10,5 @@ alias tennis="cd ~/Projects/Roland"
 alias such=git
 alias very=git
 alias wow='git status'
+
+alias ansel='~/Projects/misix/misix-gen.sh'
