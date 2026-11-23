@@ -1,0 +1,5 @@
+{
+  "name": "dan-local-mods",
+  "owner": { "name": "dubilla" },
+  "plugins": [{ "name": "backlog-pane", "source": "./" }]
+}

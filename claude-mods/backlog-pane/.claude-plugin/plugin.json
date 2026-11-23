@@ -1,0 +1,1 @@
+{ "name": "backlog-pane", "version": "0.1.0", "description": "Shows the project's backlog.md in a live-updating pane beside the chat", "types": "./types/index.d.ts" }
