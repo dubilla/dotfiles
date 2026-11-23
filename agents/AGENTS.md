@@ -15,6 +15,9 @@ Bound how far a run goes before it checks in. Capable models will happily run a 
 
 Both rules above assume a human is in the loop. When running non-interactively — a headless/`-p` run, a cron job, or any context with no one to consult — they don't apply: spawn whatever subagents the task needs and run to completion, since stopping to "ask" or "check in" just deadlocks against a human who isn't there.
 
+# Copy
+Once a project has an established voice, write user-facing copy yourself in that voice and let me edit it. Don't ask me for wording.
+
 # Dev Setup
 
 ## Dev logs
@@ -40,6 +43,7 @@ The `tee` must sit on the outermost command so all wrapper + child output is cap
 # Code & Commit Standards
 - Only commit working code: typecheck, lint, and tests must pass first.
 - Commit messages are one line, no body. Never add AI co-author trailers.
+- Expect PRs to be rebase-merged: each commit lands on the default branch as-is. Fold fixup and review-response commits into the commit they fix before the PR merges.
 - Commit messages and PR titles/descriptions describe the current state only, as though nothing else will ever change. Never write "temporarily", "for now", "until X", "ahead of the next PR", or a follow-ups section. Plans go in the chat, not in git history.
 - Don't write comments explaining code changes; git holds that history.
 - Internal services: if/else. External services: try/catch.
