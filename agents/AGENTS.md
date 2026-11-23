@@ -15,6 +15,9 @@ Bound how far a run goes before it checks in. Capable models will happily run a 
 
 Both rules above assume a human is in the loop. When running non-interactively — a headless/`-p` run, a cron job, or any context with no one to consult — they don't apply: spawn whatever subagents the task needs and run to completion, since stopping to "ask" or "check in" just deadlocks against a human who isn't there.
 
+# Commands I have to run
+Interactive commands (password prompts, Rails/DB consoles, `gcloud auth login`-style logins) can't run from an agent session. Hand me the exact command to run in my own terminal and wait for the result instead of trying.
+
 # Copy
 Once a project has an established voice, write user-facing copy yourself in that voice and let me edit it. Don't ask me for wording.
 
