@@ -56,5 +56,11 @@ The `tee` must sit on the outermost command so all wrapper + child output is cap
 - NEVER run or recommend `vercel env pull .env.local` (it overwrites local env). Pull to `.env.production` or back up first.
 - New projects: Drizzle for simple apps, Prisma for complex data models. Otherwise use what the project uses.
 
+## Shipping a slice
+- Work on a branch, never the default branch. Name it `feature/`, `fix/` or `chore/` plus a short kebab-case slug (`feature/landing-page`, `fix/quiet-token-refresh`, `chore/bump-rails`).
+- Commit whenever a step works: typecheck, lint and tests pass. A slice can take one commit or many; each commit stands on its own, since PRs are rebase-merged.
+- When the slice is complete (the user can see and use the change end to end, and reviewer findings are addressed), push and open a PR without asking. Never merge it.
+- A branch that doesn't yet deliver a full slice gets commits but no PR. Report where it stands and what's left.
+
 # Routing
 Next.js idioms first; where Next is unopinionated, Rails naming. API: HTTP verbs in `route.js` on `/api/resources[/id]`. Pages: `/resources`, `/resources/new`, `/resources/[id]`, `/resources/[id]/edit`. No `/update`, `/create`, `/view`, `/delete` segments.
