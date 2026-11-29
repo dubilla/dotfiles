@@ -30,7 +30,7 @@ HERE_MODE = "--here" in flags
 
 BEGIN = "<!-- BEGIN shared-doctrine: synced from ~/.dotfiles/agents/AGENTS.md — edit there, run agents-sync -->"
 END = "<!-- END shared-doctrine -->"
-EXCLUDE = {"vault", "dotfiles"}
+EXCLUDE = {"vault", "dotfiles", "modal-examples"}
 
 if not os.path.isfile(CANON):
     sys.exit(f"canonical doctrine not found: {CANON}")
