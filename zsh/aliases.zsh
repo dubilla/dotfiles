@@ -12,3 +12,4 @@ alias very=git
 alias wow='git status'
 
 alias ansel='~/Projects/misix/misix-gen.sh'
+alias misixchat='~/Projects/misix/misix-chat.sh'
